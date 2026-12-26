@@ -252,8 +252,8 @@ const scheduledSources = [
   },
   {
     i: 2,
-    label: 'YouTube Studio Scheduled',
-    url: 'https://studio.youtube.com/',
+    label: 'YouTube Studio Scheduled (Shorts)',
+    url: 'https://studio.youtube.com/channel/UCQ0AYzocPVP68c0yKn-4kCQ/videos/short?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D',
   },
 ]
 
@@ -296,22 +296,9 @@ async function scanExternalSchedules() {
           })
           continue
         }
-        if (src.i === 2 && !/\/videos/.test(cur.url)) {
-          const [{ result: contentHref } = {}] = await chrome.scripting
-            .executeScript({
-              target: { tabId: tab.id },
-              func: () => {
-                const a = document.querySelector(
-                  'a[href*="/videos/upload"], a#menu-paper-icon-item-1, a[href*="/videos"]',
-                )
-                return a?.href || null
-              },
-            })
-            .catch(() => [{}])
-          if (contentHref) {
-            await chrome.tabs.update(tab.id, { url: contentHref })
-            await delay(3000)
-          }
+        if (src.i === 2 && !/\/videos\/short/.test(cur.url)) {
+          await chrome.tabs.update(tab.id, { url: src.url })
+          await delay(3000)
         }
         const [{ result } = {}] = await chrome.scripting
           .executeScript({
