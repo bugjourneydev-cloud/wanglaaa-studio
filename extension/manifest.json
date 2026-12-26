@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "WANG Studio | ซิงก์ 4 แพลตฟอร์ม",
+  "version": "1.8.1",
+  "description": "ตั้งเวลา Reels 9:16 บนแพลตฟอร์มจริง (แก้ TikTok Something went wrong หลังแนบไฟล์ + meta spinbutton + ปิดหน้าต่าง YouTube)",
+  "permissions": ["activeTab", "scripting", "storage", "alarms", "tabs"],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://business.facebook.com/*",
+    "https://www.tiktok.com/*",
+    "https://www.youtube.com/*",
+    "https://studio.youtube.com/*",
+    "https://www.instagram.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WANG Studio · ซิงก์ 4 แพลตฟอร์ม"
+  }
+}

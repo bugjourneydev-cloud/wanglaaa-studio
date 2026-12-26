@@ -1,0 +1,622 @@
+body {
+  margin: 0;
+  background: #eef2f9;
+}
+#wangdesk {
+  --bg: #f3f6fc;
+  --paper: white;
+  --ink: #112343;
+  --sub: #586987;
+  --line: #e1e8f5;
+  --link: #244fc1;
+  --wash: #edf3ff;
+  --side: #0a1736;
+  --mint: #c2d8ff;
+  --cta: #2358da;
+  --depth: 0 4px 16px #15377607;
+  --warn: #924914;
+  border: none;
+  border-radius: 0;
+  font-size: 14px;
+  min-height: 100vh;
+}
+#wangdesk .shell {
+  min-height: 100vh;
+}
+#wangdesk aside {
+  background:
+    radial-gradient(ellipse at 20% 0%, #1c3670 0%, transparent 47%),
+    linear-gradient(165deg, #0f224a, #08132d 85%);
+}
+#wangdesk aside button[aria-pressed='true'],
+#wangdesk .primary {
+  background: linear-gradient(115deg, #326fee, #204dce);
+  color: white;
+  box-shadow:
+    0 4px 10px #071d5a20,
+    inset 0 1px 0 #ffffff27;
+}
+#wangdesk aside button[aria-pressed='true'] .count {
+  background: #fff;
+  color: #244fc1;
+}
+#wangdesk .logo svg {
+  background: linear-gradient(135deg, #7ec3ff, #3266f0);
+  color: white;
+}
+#wangdesk .gain {
+  color: #00755c;
+}
+#wangdesk .team {
+  color: #d5e0fa;
+}
+#wangdesk .team small {
+  color: #bac9eb;
+}
+#wangdesk .team {
+  position: sticky;
+  bottom: 0;
+  background: #091630;
+}
+#wangdesk .cards .brand {
+  font-size: 14px;
+}
+#wangdesk .cards article {
+  background: linear-gradient(160deg, #fff 68%, #f7faff);
+}
+#wangdesk #status {
+  font-size: 12px;
+  background: #e4ecff;
+  border: 1px solid #d6e2ff;
+  padding: 7px 10px;
+}
+#wangdesk .clip button[data-comments] {
+  color: var(--link);
+  background: var(--wash);
+  white-space: nowrap;
+}
+#wangdesk .clip button.unknown {
+  background: #fff4e1;
+  color: #924914;
+}
+#wangdesk .clip > * {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+#wangdesk .row a,
+#wangdesk .clip a {
+  color: var(--link);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+#wangdesk a:hover {
+  text-decoration: underline;
+}
+#wangdesk .clip a {
+  color: inherit;
+}
+#wangdesk .week ~ .row {
+  border-left: 3px solid #4978e6;
+}
+#wangdesk .week button.booked:not(.picked):after {
+  background: #265ce6;
+}
+#wangdesk .week button {
+  height: 32px;
+}
+#wangdesk .clip .thumb {
+  display: block;
+}
+#wangdesk .fields {
+  display: grid;
+  gap: 10px;
+}
+#wangdesk .fields :is(input:not([type='checkbox']), textarea, select) {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  font-size: 14px;
+}
+#wangdesk .fields textarea {
+  resize: vertical;
+}
+#wangdesk video {
+  display: block;
+  max-width: 100%;
+  max-height: 280px;
+  border-radius: 10px;
+  background: var(--side);
+}
+#wangdesk #notice {
+  background: #e7eefc;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+#wangdesk .job {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+#wangdesk .job:last-child {
+  border: 0;
+}
+#wangdesk .job a {
+  font-size: 12px;
+  color: var(--link);
+}
+#wangdesk .job button {
+  font-size: 12px;
+}
+#wangdesk .live .brand {
+  margin-bottom: 0;
+}
+#wangdesk .live {
+  display: grid;
+  gap: 15px;
+}
+#wangdesk .meter {
+  background: var(--bg);
+  border-radius: 6px;
+  height: 10px;
+  margin: 6px 0 12px;
+}
+#wangdesk .meter div {
+  height: 100%;
+  border-radius: 6px;
+}
+#wangdesk .comment {
+  overflow-wrap: anywhere;
+}
+#wangdesk .danger {
+  color: #ae3245;
+}
+#wangdesk .time24 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+#wangdesk .time24 select {
+  width: 78px;
+  display: inline-block;
+  margin-top: 0;
+  padding: 7px 8px;
+  font-weight: 600;
+  font-size: 15px;
+  appearance: auto;
+}
+#wangdesk .reel-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #e6f6ef;
+  color: #096949;
+}
+#wangdesk .reel-badge.warn {
+  background: #fff3df;
+  color: #964b0f;
+}
+#wangdesk .week button.ext-booked:not(.picked):before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #0fa49b;
+}
+#wangdesk .forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+#wangdesk .forecast-day {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+}
+#wangdesk .forecast-day.has-items {
+  background: linear-gradient(160deg, #fff, #f2f7ff);
+  border-color: #bdd0fb;
+}
+#wangdesk .plat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  background: var(--wash);
+  margin: 3px 4px 0 0;
+}
+#wangdesk .plat-chip.empty {
+  background: #f5f7fb;
+  color: var(--sub);
+  opacity: 0.72;
+}
+#wangdesk .plat-chip.conflict {
+  background: #ffe8eb;
+  color: #a61e34;
+  border: 1px solid #f5b4bf;
+}
+#wangdesk .conflict-box {
+  background: #fff3f4;
+  border: 1.5px solid #f09aa7;
+  color: #7d1528;
+  border-radius: 11px;
+  padding: 12px 14px;
+  margin: 8px 0;
+}
+#wangdesk .conflict-box b {
+  color: #9e142c;
+}
+#wangdesk .conflict-item {
+  background: #fff;
+  border: 1px solid #f5c6cd;
+  border-radius: 8px;
+  padding: 7px 10px;
+  margin-top: 6px;
+  font-size: 12.5px;
+}
+#wangdesk .conflict-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-size: 11.5px;
+  font-weight: 650;
+  background: #ffe3e7;
+  color: #a61b32;
+}
+#wangdesk .sameday-box {
+  background: #f4f7fe;
+  border: 1px solid #d5e1fb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 8px 0;
+  font-size: 12.5px;
+}
+#wangdesk .score-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+#wangdesk .score-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 650;
+}
+#wangdesk .score-pill.ok {
+  background: #dff5eb;
+  color: #086644;
+}
+#wangdesk .score-pill.wait {
+  background: #fff3d6;
+  color: #8a5600;
+}
+#wangdesk .score-pill.work {
+  background: #e3eeff;
+  color: #194bb5;
+}
+#wangdesk .score-pill.fail {
+  background: #ffe1e6;
+  color: #a6142c;
+}
+#wangdesk .job {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  background: #fff;
+}
+#wangdesk .job-time-pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #173a7a;
+  background: #edf3ff;
+  border: 1px solid #cddcff;
+  border-radius: 7px;
+  padding: 2px 8px;
+  margin-right: 6px;
+}
+#wangdesk .plat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+#wangdesk .plat-chip-ok {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #086644;
+  background: #eefaf4;
+  border: 1px solid #bce8d2;
+  border-radius: 8px;
+  padding: 4px 9px;
+}
+#wangdesk .plat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+@media (max-width: 780px) {
+  #wangdesk .plat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+#wangdesk .plat-status-row {
+  border-radius: 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+}
+#wangdesk .plat-status-row.ok {
+  background: #f3fbf7;
+  border-color: #bfe8d4;
+}
+#wangdesk .plat-status-row.wait {
+  background: #fffbf0;
+  border-color: #f3d796;
+}
+#wangdesk .plat-status-row.work {
+  background: #f2f7ff;
+  border-color: #bfd5fc;
+}
+#wangdesk .plat-status-row.fail {
+  background: #fff5f6;
+  border-color: #f3a6b4;
+}
+#wangdesk .plat-err {
+  color: #a1132a;
+  font-size: 11.5px;
+  line-height: 1.4;
+  font-weight: 500;
+  background: rgba(161, 19, 42, 0.06);
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+#wangdesk .ext-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-top: 8px;
+  background: #fafcff;
+}
+#wangdesk .preview-wrap {
+  margin-top: 14px;
+}
+#wangdesk .preview-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 10px 0 14px;
+}
+#wangdesk .preview-tabs button {
+  border: 1px solid var(--line);
+  padding: 6px 12px;
+  background: var(--bg);
+}
+#wangdesk .preview-tabs button.active {
+  background: linear-gradient(115deg, #326fee, #204dce);
+  color: #fff;
+  border-color: #204dce;
+}
+#wangdesk .phone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 14px;
+}
+#wangdesk .phone {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  max-height: 450px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(160deg, #0d1b3d, #050a18);
+  color: #fff;
+  border: 3px solid #1e2d52;
+  box-shadow: 0 10px 26px rgba(9, 22, 48, 0.22);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#wangdesk .phone video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+  z-index: 0;
+}
+#wangdesk .phone-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  color: #9cb2de;
+  font-size: 12px;
+  z-index: 0;
+}
+#wangdesk .phone-top,
+#wangdesk .phone-bottom {
+  position: relative;
+  z-index: 2;
+  padding: 12px 13px;
+}
+#wangdesk .phone-top {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.62), transparent);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+#wangdesk .phone-pill {
+  background: rgba(15, 34, 74, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+#wangdesk .phone-bottom {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.82) 15%, rgba(0, 0, 0, 0.35) 75%, transparent);
+  padding-top: 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 36px;
+  gap: 8px;
+  align-items: end;
+}
+#wangdesk .phone-author {
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#wangdesk .phone-title {
+  font-weight: 600;
+  font-size: 12.5px;
+  margin-bottom: 3px;
+  overflow-wrap: anywhere;
+}
+#wangdesk .phone-caption {
+  font-size: 11.5px;
+  color: #dbe6ff;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#wangdesk .phone-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  color: #e3ecff;
+}
+#wangdesk .phone-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  display: grid;
+  place-items: center;
+}
+#wangdesk .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 17, 38, 0.62);
+  z-index: 999;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+#wangdesk .modal-card {
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 20px;
+  max-width: 1040px;
+  width: 100%;
+  max-height: 90vh;
+  overflow: auto;
+  box-shadow: 0 18px 50px rgba(6, 15, 36, 0.35);
+}
+@container (min-width:1100px) {
+  #wangdesk .shell {
+    grid-template-columns: 202px minmax(0, 1fr);
+  }
+  #wangdesk aside {
+    padding: 30px 17px;
+    gap: 9px;
+  }
+  #wangdesk aside button {
+    font-size: 15px;
+    padding: 13px 15px;
+  }
+  #wangdesk main {
+    padding: 26px 30px;
+    max-width: 1520px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  #wangdesk .cards {
+    gap: 16px;
+  }
+  #wangdesk .cards article,
+  #wangdesk article {
+    padding: 20px;
+  }
+  #wangdesk .cols {
+    gap: 18px;
+    margin: 18px 0;
+  }
+  #wangdesk .week button {
+    height: 36px;
+  }
+  #wangdesk .legend,
+  #wangdesk small,
+  #wangdesk .muted {
+    font-size: 13px;
+  }
+  #wangdesk h3 {
+    font-size: 17px;
+  }
+  #wangdesk h2 {
+    font-size: 28px;
+  }
+  #wangdesk .logo {
+    margin-left: 10px;
+  }
+}
+@container (max-width:590px) {
+  #wangdesk .cards .brand {
+    font-size: 12px;
+  }
+  #wangdesk .week button {
+    height: 38px;
+  }
+  #wangdesk .clip {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #wangdesk header > .flex {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

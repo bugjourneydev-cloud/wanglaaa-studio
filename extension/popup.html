@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="th">
+  <meta charset="utf-8" /><style>
+    body {
+      font:
+        14px/1.5 'Leelawadee UI',
+        sans-serif;
+      width: 316px;
+      padding: 14px;
+      color: #142a50;
+    }
+    h2 {
+      margin: 0;
+    }
+    small {
+      color: #496187;
+    }
+    label {
+      display: block;
+      margin: 10px 0;
+    }
+    input,
+    button {
+      font: inherit;
+      border: 1px solid #cdd9ed;
+      box-sizing: border-box;
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 9px;
+      margin-top: 6px;
+    }
+    button {
+      background: #2156ce;
+      color: white;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: #eef3ff;
+      color: #1c44a8;
+      border-color: #c5d5f8;
+    }
+    .src-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 4px 0;
+      border-bottom: 1px solid #eef2f9;
+    }
+    .src-item button {
+      width: auto;
+      padding: 3px 8px;
+      margin: 0;
+      font-size: 11px;
+      background: #f5f7fc;
+      color: #627394;
+    }
+    #message {
+      overflow-wrap: anywhere;
+    }
+  </style>
+  <h2>WANG Studio · v1.3</h2>
+  <small>ซิงก์ครบ 4 แพลตฟอร์ม + คอมเมนต์ &amp; โพสต์คลิป</small>
+  <p id="last"></p>
+  <button id="scan">อ่านยอดทั้ง 4 ช่องตอนนี้</button>
+  <button id="scanScheduled" class="secondary">ดึงคิวตั้งเวลาล่วงหน้าเข้าปฏิทิน</button>
+  <button id="scanComments" class="secondary">อ่านยอด + เช็กคอมเมนต์ล่าสุด</button>
+  <button id="openStudio" class="secondary">เปิดหน้า WANG Studio Dashboard</button>
+  <label><input type="checkbox" style="width:auto;margin:0 6px 0 0" id="auto" checked /> อ่านอัตโนมัติทุก 60 นาที</label>
+  <div id="sources"></div>
+  <button id="account" hidden>เพิ่มช่องที่เปิดอยู่</button>
+  <hr />
+  <b>นำเข้าคลิปที่เปิดอยู่ด้วยตัวเอง</b>
+  <p id="message">กำลังอ่านยอดวิว…</p>
+  <form hidden>
+    <label>ชื่อคลิป<input required maxlength="180" id="title" /></label>
+    <label
+      >ยอดวิวที่ตรวจสอบแล้ว<input
+        type="number"
+        required
+        min="0"
+        step="1"
+        id="views"
+    /></label>
+    <label
+      ><input type="checkbox" id="estimate" style="width: auto" /> เป็นยอดประมาณ
+      เช่น 1.2K</label
+    >
+    <button>ตรวจและบันทึกใน Dashboard</button>
+  </form>
+  <script src="popup.js" type="module"></script>
+</html>

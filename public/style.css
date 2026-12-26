@@ -1,0 +1,718 @@
+#wangdesk {
+  --bg: light-dark(#f4f6fb, #101520);
+  --paper: light-dark(#fff, #1b2231);
+  --ink: light-dark(#162039, #eef2fc);
+  --sub: light-dark(#626e83, #b0bdd1);
+  --line: light-dark(#e5e9f2, #303b50);
+  --link: light-dark(#354ce0, #a7b6ff);
+  --wash: light-dark(#eef1ff, #273358);
+  --warn: light-dark(#925015, #ffc583);
+  container-type: inline-size;
+  font:
+    13px/1.55 'Leelawadee UI',
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+#wangdesk * {
+  box-sizing: border-box;
+}
+#wangdesk :is(button, select, input, textarea) {
+  font: inherit;
+  color: inherit;
+  accent-color: #445ee7;
+}
+#wangdesk :is(button, select) {
+  cursor: pointer;
+}
+#wangdesk button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: none;
+  border: 0;
+  padding: 6px;
+  color: var(--link);
+  border-radius: 8px;
+  font-weight: 550;
+}
+#wangdesk button:hover {
+  background: var(--wash);
+}
+#wangdesk button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+#wangdesk svg {
+  display: block;
+  flex: none;
+}
+#wangdesk .shell {
+  display: grid;
+  grid-template-columns: 157px minmax(0, 1fr);
+}
+#wangdesk aside {
+  background: #131c35;
+  color: #fff;
+  padding: 21px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+#wangdesk .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 700 16px system-ui;
+  letter-spacing: -0.5px;
+  margin: 0 5px 28px;
+}
+#wangdesk .logo svg {
+  background: #5268fa;
+  padding: 5px;
+  border-radius: 9px;
+}
+#wangdesk aside button {
+  width: 100%;
+  color: #c3cee6;
+  padding: 11px 9px;
+  justify-content: flex-start;
+  gap: 9px;
+  font-weight: 450;
+}
+#wangdesk aside button:hover {
+  background: #253355;
+}
+#wangdesk aside button[aria-pressed='true'],
+#wangdesk .primary {
+  background: #425ae0;
+  color: white;
+}
+#wangdesk .primary {
+  padding: 10px 15px;
+}
+#wangdesk .primary:hover {
+  background: #3248c0;
+}
+#wangdesk .team {
+  margin-top: auto;
+  padding: 18px 6px 2px;
+  color: #b8c6df;
+  border-top: 1px solid #34405b;
+  font-size: 12px;
+}
+#wangdesk main {
+  padding: 19px;
+  min-width: 0;
+}
+#wangdesk :is(.flex, header, .between) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+#wangdesk :is(header, .between) {
+  justify-content: space-between;
+}
+#wangdesk header {
+  margin-bottom: 17px;
+}
+#wangdesk :is(h2, h3) {
+  margin: 0;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+}
+#wangdesk h2 {
+  font-size: 22px;
+}
+#wangdesk h3 {
+  font-size: 15px;
+}
+#wangdesk :is(small, .muted) {
+  font-size: 12px;
+  color: var(--sub);
+}
+#wangdesk .cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+#wangdesk article {
+  padding: 15px;
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--rad, 13px);
+}
+#wangdesk .cards article {
+  padding: 13px;
+}
+#wangdesk .num {
+  font: 700 clamp(21px, 2.6cqw, 27px) / 1.35 system-ui;
+  letter-spacing: -0.9px;
+  margin-top: 11px;
+}
+#wangdesk .brand {
+  font: 600 13px system-ui;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+}
+#wangdesk .foot {
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+  padding-top: 9px;
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+#wangdesk .foot b,
+#wangdesk small {
+  display: block;
+}
+#wangdesk .cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(263px, 1fr);
+  gap: 12px;
+  margin: 12px 0;
+}
+#wangdesk :is(select, input:not([type='checkbox']), textarea) {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: var(--paper);
+  max-width: 100%;
+  min-width: 0;
+}
+#wangdesk select {
+  font-size: 12px;
+}
+#wangdesk .legend {
+  display: flex;
+  gap: 5px 12px;
+  flex-wrap: wrap;
+  font: 11px system-ui;
+  margin: 14px 0;
+}
+#wangdesk .key {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+#wangdesk .week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 2px;
+  margin: 8px 0 12px;
+}
+#wangdesk .week button {
+  position: relative;
+  height: 29px;
+  color: var(--ink);
+  font: 12px system-ui;
+  padding: 0;
+}
+#wangdesk .week .today {
+  box-shadow: inset 0 0 0 1px var(--link);
+}
+#wangdesk .week .picked {
+  background: #425ae0;
+  color: white;
+  font-weight: 700;
+}
+#wangdesk .week .booked:after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  background: currentColor;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+#wangdesk .row {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#wangdesk .row:last-child {
+  padding-bottom: 0;
+}
+#wangdesk .stretch {
+  flex: 1;
+  min-width: 100px;
+}
+#wangdesk .clip {
+  display: grid;
+  grid-template-columns: minmax(130px, 2fr) 1fr 0.8fr 0.8fr;
+  gap: 6px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+#wangdesk .thumb {
+  width: 44px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: white;
+  border-radius: 7px;
+  background: linear-gradient(130deg, #556577, #263549);
+  flex: none;
+}
+#wangdesk :is(.clip > :nth-child(3), .clip > :nth-child(4)) {
+  text-align: right;
+  justify-self: end;
+}
+#wangdesk .warn {
+  color: var(--warn);
+}
+#wangdesk .field {
+  display: block;
+  margin: 15px 0;
+}
+#wangdesk .field :is(textarea, input) {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+#wangdesk .bar {
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--wash);
+  margin: 12px 0;
+}
+#wangdesk .plabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+#wangdesk [hidden] {
+  display: none;
+}
+@container (max-width:930px) {
+  #wangdesk .shell {
+    grid-template-columns: 58px minmax(0, 1fr);
+  }
+  #wangdesk aside {
+    padding: 20px 7px;
+  }
+  #wangdesk aside span,
+  #wangdesk .team {
+    display: none;
+  }
+  #wangdesk aside button {
+    justify-content: center;
+    padding: 12px;
+  }
+  #wangdesk main {
+    padding: 13px;
+  }
+}
+@container (max-width:760px) {
+  #wangdesk .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  #wangdesk .cols {
+    grid-template-columns: 1fr;
+  }
+  #wangdesk .week button {
+    height: 38px;
+  }
+}
+@container (max-width:590px) {
+  #wangdesk .shell {
+    display: block;
+  }
+  #wangdesk aside {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 6px;
+    gap: 2px;
+  }
+  #wangdesk aside button {
+    width: auto;
+    flex: 1;
+    padding: 8px 2px;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 11px;
+  }
+  #wangdesk aside span {
+    display: inline;
+  }
+  #wangdesk .logo {
+    display: none;
+  }
+  #wangdesk .clip {
+    grid-template-columns: 1fr auto;
+  }
+  #wangdesk .clip > :nth-child(3) {
+    justify-self: start;
+  }
+  #wangdesk .clip.muted {
+    display: none;
+  }
+  #wangdesk main {
+    padding: 9px;
+  }
+  #wangdesk article,
+  #wangdesk .cards article {
+    padding: 10px;
+  }
+  #wangdesk .cards {
+    gap: 6px;
+  }
+  #wangdesk .brand {
+    font-size: 12px;
+  }
+  #wangdesk h2 {
+    font-size: 18px;
+  }
+  #wangdesk .primary {
+    padding: 9px;
+  }
+  #wangdesk .week button {
+    height: 36px;
+  }
+}
+#wangdesk {
+  --bg: light-dark(#f3f6f6, #0e191d);
+  --paper: light-dark(#fff, #18282d);
+  --ink: light-dark(#142e32, #f0f9f8);
+  --sub: light-dark(#5b6e74, #b0c5cb);
+  --line: light-dark(#e4ebeb, #304449);
+  --link: light-dark(#006f65, #85e5ce);
+  --wash: light-dark(#e5f6f0, #1b413f);
+  --side: #10292e;
+  --mint: #a0efd4;
+  --cta: #076e63;
+  --depth: 0 2px 3px #102b3004, 0 7px 20px #102b3005;
+  font:
+    13px/1.55 'Segoe UI',
+    'Leelawadee UI',
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+#wangdesk aside {
+  background:
+    radial-gradient(ellipse 220px 420px at 0 0, #ffffff0b, transparent),
+    var(--side);
+  padding-top: 24px;
+  gap: 5px;
+}
+#wangdesk .logo {
+  margin: 1px 4px 30px;
+  gap: 9px;
+  font:
+    750 18px/1.1 'Segoe UI',
+    sans-serif;
+  letter-spacing: 1.5px;
+}
+#wangdesk .logo svg {
+  padding: 6px;
+  background: var(--mint);
+  color: var(--side);
+  border-radius: 11px;
+}
+#wangdesk .logo small {
+  color: #b3c8c9;
+  letter-spacing: 3.3px;
+  font: 500 9px/1.7 'Segoe UI';
+  letter-spacing: 3.3px;
+}
+#wangdesk aside button {
+  color: #c6d6d9;
+  gap: 11px;
+  border-radius: 10px;
+  font-size: 13px;
+  padding: 12px 10px;
+}
+#wangdesk aside button:hover {
+  background: #ffffff14;
+}
+#wangdesk aside button[aria-pressed='true'] {
+  background: var(--mint);
+  color: var(--side);
+  font-weight: 650;
+}
+#wangdesk .team {
+  border-color: #ffffff24;
+  color: #d3e4e4;
+}
+#wangdesk .team small {
+  color: #aebfc2;
+  font-size: 11px;
+}
+#wangdesk .badge {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  background: #ffffff17;
+  border-radius: 50%;
+  color: var(--mint);
+  font: 600 12px system-ui;
+}
+#wangdesk .count {
+  margin-left: auto;
+  font-size: 11px;
+  border-radius: 6px;
+  padding: 0 6px;
+  color: var(--side);
+  background: var(--mint);
+}
+#wangdesk header {
+  margin: 3px 0 20px;
+}
+#wangdesk h2 {
+  font-size: 24px;
+  letter-spacing: -0.7px;
+  line-height: 1.45;
+}
+#wangdesk .primary {
+  background: var(--cta);
+  box-shadow:
+    0 3px 8px #072c2821,
+    inset 0 1px 0 #ffffff26;
+  border-radius: 10px;
+  padding: 11px 16px;
+  font-weight: 600;
+}
+#wangdesk .primary:hover {
+  background: var(--cta);
+  filter: brightness(1.12);
+}
+#wangdesk article {
+  border-radius: var(--rad, 16px);
+  box-shadow: var(--depth);
+  padding: 17px;
+}
+#wangdesk .cards article {
+  padding: 15px;
+  position: relative;
+  overflow: hidden;
+}
+#wangdesk .brand {
+  font:
+    650 13px 'Segoe UI',
+    system-ui;
+}
+#wangdesk .cards .brand {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 15px;
+}
+#wangdesk .cards .brand svg:first-child {
+  width: 25px;
+  height: 25px;
+}
+#wangdesk .brand .spark {
+  flex: 0 1 49px;
+  min-width: 0;
+}
+#wangdesk .num {
+  font:
+    650 clamp(22px, 2.8cqw, 30px) / 1.25 'Segoe UI',
+    system-ui;
+  letter-spacing: -1px;
+  margin: 1px 0 6px;
+}
+#wangdesk .gain {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--link);
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+#wangdesk .growth {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#wangdesk .growth small {
+  font-size: 11px;
+}
+#wangdesk .foot {
+  margin-top: 12px;
+  padding-top: 10px;
+}
+#wangdesk .foot div + div {
+  text-align: right;
+}
+#wangdesk .foot b {
+  font-size: 14px;
+}
+#wangdesk .cols {
+  gap: 14px;
+  margin: 14px 0;
+}
+#wangdesk .legend {
+  font-size: 11px;
+  justify-content: space-between;
+  margin: 17px 0 13px;
+}
+#wangdesk .key {
+  height: 8px;
+  width: 8px;
+}
+#wangdesk #wdvalues {
+  background: var(--bg);
+  padding: 9px 11px;
+  border-radius: 9px;
+  font:
+    550 12px 'Segoe UI',
+    system-ui;
+}
+#wangdesk .week {
+  gap: 3px;
+  margin: 12px 0 8px;
+}
+#wangdesk .week button {
+  font:
+    500 12px 'Segoe UI',
+    system-ui;
+  border-radius: 9px;
+}
+#wangdesk .week .picked {
+  background: var(--cta);
+  color: white;
+}
+#wangdesk .week .booked:not(.picked):after {
+  color: var(--link);
+}
+#wangdesk .week + .between {
+  border-top: 1px solid var(--line);
+  padding-top: 7px;
+}
+#wangdesk .week ~ .row {
+  padding: 8px;
+  background: var(--wash);
+  border: 0;
+  border-radius: 9px;
+  gap: 8px;
+  margin-top: 5px;
+}
+#wangdesk .week ~ .row > b {
+  font-size: 12px;
+  color: var(--link);
+}
+#wangdesk .clip {
+  padding: 12px 0;
+}
+#wangdesk .clip.muted {
+  background: var(--bg);
+  border: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+#wangdesk .clip.muted + .clip {
+  border: 0;
+}
+#wangdesk .clip button {
+  background: var(--wash);
+  font-size: 12px;
+  padding: 4px 10px;
+}
+#wangdesk .clip button[data-comments='1'] {
+  background: var(--bg);
+  color: var(--sub);
+}
+#wangdesk .thumb {
+  width: 52px;
+  height: 36px;
+  overflow: hidden;
+}
+#wangdesk .thumb svg {
+  width: 100%;
+  height: 100%;
+}
+#wangdesk .stretch {
+  overflow-wrap: anywhere;
+}
+#wangdesk .spark {
+  margin-left: auto;
+  width: 49px;
+  height: 23px;
+}
+#wangdesk .week button:hover:not(.picked) {
+  background: var(--wash);
+}
+@container (max-width:930px) {
+  #wangdesk .logo {
+    margin: 0 auto 23px;
+  }
+  #wangdesk aside button {
+    padding: 12px 0;
+  }
+  #wangdesk .count {
+    display: none;
+  }
+  #wangdesk .cards article {
+    padding: 11px;
+  }
+  #wangdesk .spark {
+    width: 34px;
+  }
+}
+@container (max-width:760px) {
+  #wangdesk .spark {
+    width: 56px;
+  }
+}
+@container (max-width:590px) {
+  #wangdesk aside {
+    padding: 7px;
+    gap: 2px;
+  }
+  #wangdesk aside button {
+    padding: 8px 1px;
+    gap: 4px;
+    font-size: 11px;
+  }
+  #wangdesk .spark {
+    display: none;
+  }
+  #wangdesk h2 {
+    font-size: 19px;
+  }
+  #wangdesk .primary {
+    padding: 9px 12px;
+  }
+  #wangdesk header {
+    margin: 6px 0 12px;
+  }
+  #wangdesk article {
+    padding: 11px;
+  }
+  #wangdesk .cards .brand {
+    margin-bottom: 10px;
+  }
+  #wangdesk .growth {
+    gap: 3px;
+  }
+  #wangdesk .cards article {
+    padding: 10px;
+  }
+  #wangdesk .thumb {
+    width: 36px;
+    height: 30px;
+  }
+  #wangdesk .legend {
+    justify-content: flex-start;
+  }
+}

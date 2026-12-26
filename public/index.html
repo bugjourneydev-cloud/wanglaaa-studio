@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WANG Studio | ศูนย์จัดการวิดีโอ</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/ui.js"></script>
+    <link rel="stylesheet" href="/navy.css" />
+  </head>
+  <body>
+    <div id="wangdesk">
+      <div class="shell">
+        <aside>
+          <div class="logo"></div>
+          <div class="team"></div>
+        </aside>
+        <main>
+          <header>
+            <div>
+              <h2>ภาพรวมทุกช่อง</h2>
+              <small></small>
+            </div>
+            <div class="flex">
+              <button id="sync-followers-btn" data-sync-followers hidden>
+                ดึงยอดติดตาม ↻
+              </button
+              ><button id="status" data-go="6"></button
+              ><button class="primary" id="wdnew">ลงวิดีโอ</button>
+            </div>
+          </header>
+          <div id="notice" role="status" hidden></div>
+          <div id="wdview">กำลังอ่านข้อมูล…</div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
